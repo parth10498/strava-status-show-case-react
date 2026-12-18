@@ -47,43 +47,42 @@ A state-of-the-art, **100% standalone React** application showcasing athletic pe
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (version 18+ or 20+ recommended)
-- 
-pm (included with Node.js)
+- npm (included with Node.js)
 
 ### Installation
 From the project folder (strava-status-react):
 `ash
 npm install
-`
+```
 
 ### Development Server
 Start the local Vite development server:
 `ash
 npm run dev
-`
+```
 Open **http://localhost:5173/** in your web browser.
 
 ### Production Build
 Build the minified production bundle:
 `ash
 npm run build
-`
+```
 Preview the production build locally:
 `ash
 npm run preview
-`
+```
 
 ### Linting
 Validate the codebase with Oxlint:
 `ash
 npm run lint
-`
+```
 
 ---
 
 ## 📁 Project Structure
 
-`
+```
 strava-status-react/
 ├── public/                     # Static assets (favicons, SVGs)
 ├── src/
@@ -122,9 +121,15 @@ strava-status-react/
 ├── index.html
 ├── package.json
 └── vite.config.js
-`
+```
 
 ---
 
 ## 🔒 Privacy & Data Storage
 All activity and athlete data is stored exclusively in your browser's localStorage. No data is uploaded or sent to any external server (except optional direct calls to Strava when providing a personal access token, and free Open-Meteo for live weather).
+
+## Live demo
+
+[Open the fitness analytics dashboard](https://parth-strava.vercel.app/)
+
+For demonstrations, prefer sample activity data. Review any bundled GPS routes for sensitive start and end locations before sharing publicly.
